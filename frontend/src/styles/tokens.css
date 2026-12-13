@@ -1,0 +1,30 @@
+/* Tasarım sistemi: design-system/muteahhit-demo/MASTER.md (Minimalism & Swiss) — sıcak taş zemin + kiremit vurgu.
+   Başlık Playfair Display, metin Inter. Marka değişince yalnız renk değişkenleri güncellenir. */
+:root {
+  --c-bg: #f6f4ef;
+  --c-surface: #ffffff;
+  --c-ink: #1c1b19;
+  --c-muted: #5c574e;
+  --c-line: #e2ddd2;
+  --c-dark: #161513;
+  --c-dark-2: #22211e;
+  --c-on-dark: #f4f1ea;
+  --c-on-dark-muted: #b9b3a7;
+  --c-accent: #a84b24;       /* beyaz metinle 5,6:1 */
+  --c-accent-hover: #8f3f1d;
+  --c-on-accent: #ffffff;
+  --c-danger: #b42318;
+  --c-success: #1f7a44;
+
+  --f-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --f-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 136px;
+  --r-sm: 6px; --r-md: 12px; --r-lg: 20px; --r-pill: 999px;
+  --shadow-md: 0 10px 30px -12px rgb(28 27 25 / 0.22);
+  --shadow-lg: 0 30px 60px -24px rgb(28 27 25 / 0.35);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 240ms;
+  --container: 1240px;
+  --header-h: 72px;
+}
